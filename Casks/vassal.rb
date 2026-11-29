@@ -1,6 +1,6 @@
 cask "vassal" do
-  version "3.8.3"
-  sha256 "8a3aa697609c7dd22b2acf05afad92ef5562c02bf2ea6f2a01cb37758941d536"
+  version "3.8.4"
+  sha256 "83caaa05499189f718a85b17ac144a686abdbbec37ce8dea4b70d037ec99999a"
 
   url "https://github.com/vassalengine/vassal/releases/download/#{version}/VASSAL-#{version}-macos-universal.dmg"
   name "VASSAL"
