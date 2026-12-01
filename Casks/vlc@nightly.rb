@@ -2,14 +2,14 @@ cask "vlc@nightly" do
   arch arm: "arm64", intel: "x86_64"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "intel64"
 
-  sha256 arm:   "611383381c5a19c757ef4c3af93300064f82774ad97e18d72f0ae6fadc1175e9",
-         intel: "1dc860d84d187877d4524ff6a13a5b34b1da4d0718398f72fa0728d5953c5c5d"
+  sha256 arm:   "89332e8c4c47d1ccf4c2f5fb09c10b7faf3be4631ee10dd7667b9ed45f95e02d",
+         intel: "1aeb23778363ddb7845a521d51cc3e4f5626e63f59f6baa83f16d07cdd5ee2d5"
 
   on_arm do
-    version "4.0.0,20261129-0413,a75e766d"
+    version "4.0.0,20261130-0413,c5d6cdb8"
   end
   on_intel do
-    version "4.0.0,20261129-0415,a75e766d"
+    version "4.0.0,20261130-0415,c5d6cdb8"
   end
 
   url "https://artifacts.videolan.org/vlc/nightly-macos-#{arch}/#{version.csv.second}/vlc-#{version.csv.first}-dev-#{livecheck_arch}-#{version.csv.third}.dmg"
