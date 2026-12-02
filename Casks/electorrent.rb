@@ -1,6 +1,6 @@
 cask "electorrent" do
-  version "2.17.2"
-  sha256 "44d82cbdc01a62e02ea200ce41f692071b6d349c6ba4d5fe1d98a882109571c4"
+  version "2.17.3"
+  sha256 "86c3ffcf433a53562e878a1eb14c402c0d30de6cc9820b4bfeccb3d9a782b360"
 
   url "https://github.com/tympanix/Electorrent/releases/download/v#{version}/Electorrent-#{version}-universal.dmg"
   name "Electorrent"
@@ -16,7 +16,7 @@ cask "electorrent" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Electorrent.app"
 
