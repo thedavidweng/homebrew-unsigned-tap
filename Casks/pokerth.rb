@@ -1,6 +1,6 @@
 cask "pokerth" do
-  version "2.1.11"
-  sha256 "d354cf593af6c624a70c63f9dc07ff44b45eb09f60a7c8a89a565c1372c363b2"
+  version "2.1.12"
+  sha256 "06dc8962ca0311afdfe1ea78d44e69ddabb41ef1b20be844e7bca0da48b918ab"
 
   url "https://downloads.sourceforge.net/pokerth/PokerTH-#{version}-Combined.dmg"
   name "PokerTH"
