@@ -1,6 +1,6 @@
 cask "tortoisehg" do
-  version "7.0.1"
-  sha256 "3d182c25ae5873d4f3886839e0768eb4dc84588f3a0f89bc5d61890b5e7a01b1"
+  version "7.2.5"
+  sha256 "271e386c070b3a3d20e101e24b613870f0b2e5f251daf2c0288da6c15821cbc3"
 
   url "https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-#{version}-mac-x64-qt5.dmg"
   name "TortoiseHg"
