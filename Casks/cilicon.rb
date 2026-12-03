@@ -1,6 +1,6 @@
 cask "cilicon" do
-  version "2.4.2,25"
-  sha256 "b4886bc74d6c4a802b24ef3bc40afa894d8cc13e9c25a912fdc6940a1a79a17c"
+  version "2.4.3,28"
+  sha256 "d0af9c0712e0634c04ab4255e5e982603e247ad35012084c62336e2ee837d44b"
 
   url "https://github.com/traderepublic/Cilicon/releases/download/v#{version.csv.first}/Cilicon_#{version.csv.first}_#{version.csv.second}_adhoc.zip"
   name "Cilicon"
