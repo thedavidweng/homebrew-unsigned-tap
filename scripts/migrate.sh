@@ -28,19 +28,23 @@ tty_yellow="$(tty_mkbold 33)"
 tty_bold="$(tty_mkbold 39)"
 tty_reset="$(tty_escape 0)"
 
-ohai() {
+ohai()
+{
   printf "${tty_blue}==>${tty_bold} %s${tty_reset}\n" "$*"
 }
 
-warn() {
+warn()
+{
   printf "${tty_yellow}Warning${tty_reset}: %s\n" "$*" >&2
 }
 
-onoe() {
+onoe()
+{
   printf "${tty_red}Error${tty_reset}: %s\n" "$*" >&2
 }
 
-abort() {
+abort()
+{
   onoe "$*"
   exit 1
 }
