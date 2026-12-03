@@ -1,9 +1,9 @@
 cask "librewolf" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "161.0,1"
-  sha256 arm:   "5f5116de8b28eab07ddece340f10c47af7b898eeee1e229440e35388518fb9ad",
-         intel: "39279c7591b20354292f5cbd51a680ec1a35c7b2c4e38f49654a6c8bf9be5910"
+  version "161.0.1,1"
+  sha256 arm:   "536fea565d9c1bf3438cd57b66e6326fa47f54961e40ce6cd4ac0247f4758b0a",
+         intel: "92093dfcf60323c522b350aa2b256cbfaa58af4948f3354f5b1e46d7a2f1e174"
 
   url "https://codeberg.org/api/packages/librewolf/generic/librewolf/#{version.tr(",", "-")}/librewolf-#{version.tr(",", "-")}-macos-#{arch}-package.dmg"
   name "LibreWolf"
