@@ -14,19 +14,24 @@ set -euo pipefail
 TAP="thedavidweng/unsigned-tap"
 
 # String formatting helpers (aligned with Homebrew official installer / Library/Homebrew/utils/formatter.sh)
+# Plain assignments instead of $(tty_mkbold ...): set -e does not apply inside
+# command substitutions, and /bin/bash 3.2 on macOS has no inherit_errexit.
 if [[ -t 1 ]]
 then
-  tty_escape() { printf "\033[%sm" "$1"; }
+  tty_blue=$'\033[1;34m'
+  tty_red=$'\033[1;31m'
+  tty_green=$'\033[1;32m'
+  tty_yellow=$'\033[1;33m'
+  tty_bold=$'\033[1;39m'
+  tty_reset=$'\033[0m'
 else
-  tty_escape() { :; }
+  tty_blue=""
+  tty_red=""
+  tty_green=""
+  tty_yellow=""
+  tty_bold=""
+  tty_reset=""
 fi
-tty_mkbold() { tty_escape "1;$1"; }
-tty_blue="$(tty_mkbold 34)"
-tty_red="$(tty_mkbold 31)"
-tty_green="$(tty_mkbold 32)"
-tty_yellow="$(tty_mkbold 33)"
-tty_bold="$(tty_mkbold 39)"
-tty_reset="$(tty_escape 0)"
 
 ohai()
 {
@@ -105,7 +110,8 @@ EOS
 done
 
 # Ensure tap
-if ! brew tap | grep -q "^${TAP}$"
+tapped="$(brew tap 2>/dev/null || true)"
+if ! grep -qx "${TAP}" <<<"${tapped}"
 then
   ohai "Tapping ${TAP} ..."
   brew tap "${TAP}"
@@ -113,7 +119,7 @@ fi
 
 # Automatically trust tap if supported by Homebrew version
 brew_commands="$(brew commands 2>/dev/null || true)"
-if echo "${brew_commands}" | grep -q "^trust$"
+if grep -qx "trust" <<<"${brew_commands}"
 then
   brew trust "${TAP}" >/dev/null 2>&1 || true
 fi
@@ -148,11 +154,11 @@ do
     then
       installed_tap=$(python3 -c "import json; print(json.load(open('${receipt}')).get('source',{}).get('tap',''))" 2>/dev/null || echo "")
     fi
-    if [[ "${installed_tap}" = "${TAP}" ]]
+    if [[ "${installed_tap}" == "${TAP}" ]]
     then
       continue
     fi
-    if [[ -z "${installed_tap}" ]] || [[ "${installed_tap}" = "homebrew/cask" ]]
+    if [[ -z "${installed_tap}" ]] || [[ "${installed_tap}" == "homebrew/cask" ]]
     then
       TO_MIGRATE+=("${cask}")
     else
