@@ -1,6 +1,6 @@
 cask "dungeon-crawl-stone-soup-tiles" do
-  version "0.34.1"
-  sha256 "b59b334d8cb06b5a5e26c490d4c08c8ac7762dc7b8f4a03cd800ca34aba6ac9a"
+  version "0.35.0"
+  sha256 "55f5d405f0e0981e265f17a274196243cb86346a158e81887d86ac02f8a71512"
 
   url "https://github.com/crawl/crawl/releases/download/#{version}/dcss-#{version}-macos-tiles-universal.zip"
   name "Dungeon Crawl Stone Soup"
