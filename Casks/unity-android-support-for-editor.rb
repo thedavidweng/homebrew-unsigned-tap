@@ -1,6 +1,6 @@
 cask "unity-android-support-for-editor" do
-  version "6000.6.11f1,34837772f4f8"
-  sha256 "bc6f64decd5a80c35f64ef113081349767b180920002237b5fd78e81b3df919d"
+  version "6000.6.12f1,ab2f669eaf9f"
+  sha256 "725e4e0fd5f4b8040ca12de10baf14800349de92a71be847f6eb00211bff2ed9"
 
   url "https://download.unity3d.com/download_unity/#{version.csv.second}/MacEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-#{version.csv.first}.pkg"
   name "Unity Android Build Support"

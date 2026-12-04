@@ -1,5 +1,5 @@
 cask "ultimate" do
-  version "3.0.16.828"
+  version "3.0.16.830"
   sha256 :no_check
 
   url "https://download.epubor.com/epubor_ultimate.zip"

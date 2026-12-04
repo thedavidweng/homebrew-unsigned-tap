@@ -1,9 +1,9 @@
 cask "forkgram" do
   arch arm: "arm64", intel: "x86"
 
-  version "7.4.7"
-  sha256 arm:   "7bb2373f112653ecdb56d15edbb04394fedbe3fed0505fbc5f5271a84d5bbb74",
-         intel: "47e9b507b4fdfde9defc43b26b8cdcb70bacabdbe7e6ab1dc391d7aee9d5a5c5"
+  version "7.5.0"
+  sha256 arm:   "9a5f50a2d7dd434ee4736d294053c811e85d6e98080a984d0c8941f2d20aa4a4",
+         intel: "5e878c94f93ddfd0779664d4ccd91ee64dab51f173f9ef946ac343b9763a3db7"
 
   url "https://github.com/Forkgram/tdesktop/releases/download/v#{version}/Forkgram.macOS.no.auto-update_#{arch}.zip"
   name "Forkgram"

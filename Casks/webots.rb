@@ -1,6 +1,6 @@
 cask "webots" do
-  version "R2025a"
-  sha256 "484f6cc84ca794dd33e410b0bfc030132cc5b163a882c350c1d293d06d87584f"
+  version "R2027a"
+  sha256 "869d8a21562c04dc26544b00738105f18d417d66c8fd9fdc7d225f9d9799156a"
 
   url "https://github.com/cyberbotics/webots/releases/download/#{version}/webots-#{version}.dmg"
   name "Cyberbotics Webots Robot Simulator"
