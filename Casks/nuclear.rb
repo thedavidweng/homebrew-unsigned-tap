@@ -1,9 +1,9 @@
 cask "nuclear" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.57.0"
-  sha256 arm:   "0b088781fdcc6d1269cb5bec1c93697e5a50cac235bb68e8a8620f26f75e5d7b",
-         intel: "750017d8c76d31df36ef2184abc596cf3502637078d68a441a7e398454687794"
+  version "1.58.0"
+  sha256 arm:   "aab6bc503621bd2169a6a8666c5a86bdc0a86d5741350fe84f35cbd0e52adbfd",
+         intel: "87f2a623e9bdb3064b71268104a8d70121c5decd2bb4d0afc9a97a4af09ebabb"
 
   url "https://github.com/nukeop/nuclear/releases/download/player%40#{version}/Nuclear_#{version}_#{arch}.dmg"
   name "Nuclear"
