@@ -1,6 +1,6 @@
 cask "dungeon-crawl-stone-soup-console" do
-  version "0.34.1"
-  sha256 "c8e5c06bad71c45b6c453cc1cc554d733acc73450219732944213d64af138b17"
+  version "0.35.0"
+  sha256 "c03334159a62211ae9366d31a8c6eae1a9f18293f195a9f393f39cd3f069a856"
 
   url "https://github.com/crawl/crawl/releases/download/#{version}/dcss-#{version}-macos-console-universal.zip"
   name "Dungeon Crawl Stone Soup"
