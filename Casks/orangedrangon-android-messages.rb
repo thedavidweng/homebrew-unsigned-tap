@@ -1,6 +1,6 @@
 cask "orangedrangon-android-messages" do
-  version "6.1.1"
-  sha256 "1a6a423a45dcc440ba6a259d9fe8e4359a6b8ef96df92a0f7872c6523e369cc2"
+  version "7.1.0"
+  sha256 "9dba5872d0362300d5beda68513eae59aeca5472390a43b2268dc9dfe775174b"
 
   url "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v#{version}/Android-Messages-v#{version}-mac-universal.zip"
   name "Android Messages Desktop"
@@ -12,7 +12,7 @@ cask "orangedrangon-android-messages" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Android Messages.app"
 
