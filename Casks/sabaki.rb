@@ -15,9 +15,9 @@ cask "sabaki" do
     end
   end
   on_monterey :or_newer do
-    version "0.60.0"
-    sha256 arm:   "b088788113a84748d75f63067efb99a98e95e0229dfb03d565295c70c524ed50",
-           intel: "c44b9f253351e84d91b40cfd51257d12fc6772980791fbdf42e253f7f17ca992"
+    version "0.60.3"
+    sha256 arm:   "ab36bc11fd971bedb704f56d6880d29d91c6edd052c6b0e1f180df3e67788d98",
+           intel: "80a1c16c45f1ede28a30a846e001ed35657ed0be6f1aaaedf13060beb5d2d524"
 
     url "https://github.com/SabakiHQ/Sabaki/releases/download/v#{version}/sabaki-v#{version}-mac-#{arch}.dmg"
 
