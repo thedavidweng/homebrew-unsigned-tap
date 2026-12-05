@@ -2,4 +2,4 @@
 *.log
 steps_output.txt
 __pycache__/
-*.pyc
+*.py[cod]
