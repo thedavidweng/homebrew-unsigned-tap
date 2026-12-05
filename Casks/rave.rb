@@ -1,6 +1,6 @@
 cask "rave" do
-  version "1.18.34"
-  sha256 "f846eb0e64724f3b159de650c1fd5233ed07ebae3d5e5d2d549a82548f9f626e"
+  version "1.18.35"
+  sha256 "dd3a90b4ab91112f441eb8ffcf42e3df09da0dfc4f56cee75d6922c5cd1c84c0"
 
   url "https://static.rave-web.com/rave-desktop/mac/x64/Rave-#{version}.dmg"
   name "Rave"
@@ -13,7 +13,7 @@ cask "rave" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Rave.app"
 
