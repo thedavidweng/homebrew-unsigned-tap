@@ -1,6 +1,6 @@
 cask "brewtarget" do
-  version "5.3.1"
-  sha256 "87c9ad33d8e5ed1097930e83f8df971119417bfb0f685a85414d4838d028f246"
+  version "5.4.0"
+  sha256 "36a93be07c0c0669200e159d3fe5a30ead8308c0a9e3ec7922eef4790d9a440f"
 
   url "https://github.com/Brewtarget/brewtarget/releases/download/v#{version}/brewtarget_#{version}_MacOS.dmg"
   name "brewtarget"
