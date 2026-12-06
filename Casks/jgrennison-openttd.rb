@@ -1,6 +1,6 @@
 cask "jgrennison-openttd" do
-  version "0.73.5"
-  sha256 "bb6a536ba89e9b535d3226a736ee7670c46f2baf9ea2670bad67f07ad7ab0845"
+  version "0.74.0"
+  sha256 "37d50f3030ae793fd1ef684143a26eb35d1b365000422ffce4fceaaf24f83f0c"
 
   url "https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-#{version}/openttd-jgrpp-#{version}-macos-universal.dmg"
   name "JGR's OpenTTD Patchpack"
