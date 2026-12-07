@@ -1,6 +1,6 @@
 cask "metasploit" do
-  version "6.5.15,20261204055551"
-  sha256 "f87e8e67a0aae336762e51772aaedd73674e55f7692db8d1c2bb7f30f4303bf5"
+  version "6.5.15,20261207055547"
+  sha256 "d6380d40faef459c69554bd9931404cc6f553c9f7aca5fb29bc6086eaa3c6350"
 
   url "https://osx.metasploit.com/metasploit-framework-#{version.csv.first}-#{version.csv.second}-1rapid7-1.x86_64.pkg"
   name "Metasploit Framework"
