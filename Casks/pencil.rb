@@ -1,6 +1,6 @@
 cask "pencil" do
-  version "4.0.0"
-  sha256 "ae00709acfe02a1d171f87f271d334f12c0dc5d4493086a05ce4998a7eb3388d"
+  version "4.1.0"
+  sha256 "57148560caa56097402ee69b5abe530a31de7f4c36c31d1c37e71cfcf07c0dad"
 
   url "https://pencil.evolus.vn/dl/V#{version}.ga/Pencil-#{version}-universal.dmg"
   name "Pencil"
