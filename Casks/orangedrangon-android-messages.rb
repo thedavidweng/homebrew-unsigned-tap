@@ -10,8 +10,8 @@ cask "orangedrangon-android-messages" do
     end
   end
   on_ventura :or_newer do
-    version "7.1.1"
-    sha256 "83ab67a14d56095b67f7ac4ee9d3f7e90daa0e5de7e95b2e64a77ac755c6c5ee"
+    version "7.2.0"
+    sha256 "45fc6d2e8f28d13a9c7fc2c27add8d8d7fe3a7159503fe8f8869222c3bf404ca"
 
     livecheck do
       url :url
