@@ -1,6 +1,6 @@
 cask "operadriver" do
-  version "158.0.8127.37"
-  sha256 "c450b057264282ba012d0a1fc13d55ba488a6b99ac7f09b55572752353f035de"
+  version "159.0.8154.34"
+  sha256 "e0dba4c98b6cc104343916696e65dd60535de735f2a9bfe112fceecbeeca0f1e"
 
   url "https://github.com/operasoftware/operachromiumdriver/releases/download/v.#{version}/operadriver_mac64.zip"
   name "OperaChromiumDriver"
