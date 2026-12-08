@@ -1,6 +1,6 @@
 cask "rave" do
-  version "1.18.35"
-  sha256 "dd3a90b4ab91112f441eb8ffcf42e3df09da0dfc4f56cee75d6922c5cd1c84c0"
+  version "1.18.36"
+  sha256 "3a4a32f3089a0728140f7ddc9bd54321547264ad179a1b57ff6fe1d3624eba14"
 
   url "https://static.rave-web.com/rave-desktop/mac/x64/Rave-#{version}.dmg"
   name "Rave"
