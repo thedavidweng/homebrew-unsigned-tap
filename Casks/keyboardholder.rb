@@ -1,6 +1,6 @@
 cask "keyboardholder" do
-  version "1.14.16"
-  sha256 "42d0f8d93a8073ffe3094d2508d771a72454907da5d982beba85c9bbed9db05d"
+  version "1.14.18"
+  sha256 "8fefe4e7c468d674a2b1d28afbd4e19fd4ca75e613e398022caea07a9a1421d5"
 
   url "https://github.com/leaves615/KeyboardHolder/releases/download/v#{version}/KeyboardHolder-#{version}.zip"
   name "KeyboardHolder"
