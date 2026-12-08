@@ -1,9 +1,9 @@
 cask "pyfa" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.70.1"
-  sha256 arm:   "7a73f724a31b92cd2362fa254ad12816cf52d81c4c123e0c9d02dfff399d6a4c",
-         intel: "714efea043976e413544144f7e0c7443d7457dce4ac01649fff4b8c94982cc0c"
+  version "2.71.0"
+  sha256 arm:   "68b53a4572631f3aea03bc7bb30a91349c95c1cafe9663ee88913866b4a59835",
+         intel: "5c6acbe2082b5b2f0ae18d85d15f6f6800454c4b015b16971add2478dffccf17"
 
   url "https://github.com/pyfa-org/Pyfa/releases/download/v#{version}/pyfa-v#{version}-mac-#{arch}.zip"
   name "pyfa"
