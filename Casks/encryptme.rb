@@ -1,6 +1,6 @@
 cask "encryptme" do
-  version "4.4.0"
-  sha256 "3dda64ebde80fea167184e18647b0a42ff8d190c6119197e58e3883245ebf477"
+  version "4.4.3"
+  sha256 "c9e8b7e83ce5e68d61ac1bbe0af1121dc62e16baed99b4ab34a1575d7fc81718"
 
   url "https://static.encrypt.me/downloads/osx/updates/Release/EncryptMe-#{version}.dmg"
   name "EncryptMe"
@@ -14,7 +14,7 @@ cask "encryptme" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "EncryptMe.app"
 
