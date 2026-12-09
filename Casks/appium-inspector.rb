@@ -1,9 +1,9 @@
 cask "appium-inspector" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.11.5"
-  sha256 arm:   "6b8783e8f080d17e0417f807b9e0bc3575b0c7483f8f69b7269979db4128689c",
-         intel: "3a7e1602950ac5390c223bab771eb0d004f47c94772e39b2d56fd6b60b0c9c60"
+  version "2026.12.1"
+  sha256 arm:   "724a83a44d40799099e20e7a747962fb442c26dd119ac20979d631285e6f5fba",
+         intel: "07f84f35f8eca689efe7768784ad4007f39ff1c4aaf9aee1a57668d095abcc6d"
 
   url "https://github.com/appium/appium-inspector/releases/download/v#{version}/Appium-Inspector-#{version}-mac-#{arch}.zip"
   name "Appium Inspector GUI"
