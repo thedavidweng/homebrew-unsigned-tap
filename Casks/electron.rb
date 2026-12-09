@@ -1,9 +1,9 @@
 cask "electron" do
   arch arm: "arm64", intel: "x64"
 
-  version "45.6.2"
-  sha256 arm:   "6b09fcc666a880fa5431730b71c7cf4c8149b02603c025c2e827bc6f8a54f50d",
-         intel: "04d851fe0c3f832c18ea36088b490e9a61684b0f3e5af38fa6e01ba664fccc0a"
+  version "45.7.0"
+  sha256 arm:   "6ccded869a1211225ae94258a0988429fe02aedbdafd979e09fb91c9445a01b3",
+         intel: "1c1610dd4f2176690ad8b89a4db62f1beef155c05db372bd5c5c4493f5bc3091"
 
   url "https://github.com/electron/electron/releases/download/v#{version}/electron-v#{version}-darwin-#{arch}.zip"
   name "Electron"
