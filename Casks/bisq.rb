@@ -1,9 +1,9 @@
 cask "bisq" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.10.12"
-  sha256 arm:   "9db7885ee18f651b697e5a4e8c101f73a71b55d30957dd8476885e25dd84e61f",
-         intel: "8ba1c24f398d97bbcf09f7ff3ff3d4540c41becb265e0268ed7671a1e0d79213"
+  version "1.10.13"
+  sha256 arm:   "be10de688d49d2e017afb4edf6b03d8137f9fbe60890294b2025f3a28c623dd1",
+         intel: "1c31e0da8e6d67a3262f00edbf568e82f516a7eaf95502812922f31e714b274b"
 
   url "https://github.com/bisq-network/bisq/releases/download/v#{version}/Bisq-#{arch}-#{version}.dmg"
   name "Bisq"
