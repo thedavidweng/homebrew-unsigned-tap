@@ -1,9 +1,9 @@
 cask "chromedriver" do
   arch arm: "arm64", intel: "x64"
 
-  version "159.0.8154.59"
-  sha256 arm:   "18a07cb9cc5585c70dd4fabd5b490825a74e43b73f49fda4e7881956a3d1da07",
-         intel: "8e581de1cffe9691a8dc8ef70fb23c44649b4f569370524a27ac49f1807a5952"
+  version "160.0.8195.19"
+  sha256 arm:   "31e42fa78d61596507aebd514da530f17d7c00bcf3360fcb3715fd14d45193b1",
+         intel: "7b3ee24dabd6cdb281b8fd67c8e60e14826206e624a2f80868def1625b65cb7b"
 
   url "https://storage.googleapis.com/chrome-for-testing-public/#{version}/mac-#{arch}/chromedriver-mac-#{arch}.zip"
   name "ChromeDriver"
