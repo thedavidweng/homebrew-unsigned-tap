@@ -1,9 +1,9 @@
 cask "tritium" do
   arch arm: "arm64", intel: "x86"
 
-  version "5.2.0"
-  sha256 arm:   "c901314882b0d73c301b368707a908adaae3cbaed6a843789ced74f34faacef3",
-         intel: "efbaf81b5c099d829c94d53a57f659adc54e046fc0805c1840f97e50ad60c680"
+  version "5.3.0"
+  sha256 arm:   "992ca97c1b1f82ffa12694ddab27466f3d70963c917422f0eaf2a4efd9ed834c",
+         intel: "6a0146423781d86d9f82131ca7cd0f298322c310cd6dcb022c78198aa8001f98"
 
   url "https://tritium.legal/static/releases/tritium-macos-#{arch}.#{version}.zip"
   name "Tritium"
