@@ -1,6 +1,6 @@
 cask "gpxsee" do
-  version "16.20"
-  sha256 "237ff05ccc395bfeda185f86853adb25a242310ed4a48ae142b74d5e1c946790"
+  version "16.21"
+  sha256 "88d654c22ac0dc8b0ec9c731fba6747259a89ed3145fa719246c22020bc77a05"
 
   url "https://downloads.sourceforge.net/gpxsee/Mac%20OS%20X/GPXSee-#{version}.dmg"
   name "GPXSee"
