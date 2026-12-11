@@ -1,9 +1,9 @@
 cask "chromium-gost" do
   arch arm: "arm64", intel: "amd64"
 
-  version "156.0.8078.129"
-  sha256 arm:   "3daad45c2402d4cedac13733665dff0f1ca827c3b6a795cadcc421f8d1a9c619",
-         intel: "e9116f1a2bde2678846c53d55eee1667de186e52aeb3258a84dadc59e0f2ca5b"
+  version "156.0.8078.149"
+  sha256 arm:   "317221729a9a95149a6080638a0721e6215e468d7f5873350e88ce2fa932ed8b",
+         intel: "f0dd1510606e87a832b851f02b170d52aa02599326e2a0766d28ddd69cf92026"
 
   url "https://github.com/deemru/Chromium-Gost/releases/download/#{version}/chromium-gost-#{version}-macos-#{arch}.tar.bz2"
   name "Chromium-Gost"
