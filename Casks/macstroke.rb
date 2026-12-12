@@ -8,8 +8,8 @@ cask "macstroke" do
     end
   end
   on_ventura :or_newer do
-    version "3.2.6"
-    sha256 "a550ec1c6d6467ea5afcdde64844d7f4247f0c707cb5a48d73aa5bfe17a94b5a"
+    version "3.2.7"
+    sha256 "39e1b7bf831211964a0e889514abf77cf44d204281433c3c20a5e7334b19f9a0"
 
     livecheck do
       url :url
