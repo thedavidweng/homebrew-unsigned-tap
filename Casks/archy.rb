@@ -1,6 +1,6 @@
 cask "archy" do
-  version "2.44.2"
-  sha256 "85335dbd817cb11d440df0599413373d680daa813605b2c59a5c069a86124e1d"
+  version "2.44.3"
+  sha256 "4abecdd2bb7361575ff175a065e1d13c972f369df7054a240d3d17cf47cf6012"
 
   url "https://sdk-cdn.mypurecloud.com/archy/#{version}/archy-macos.zip"
   name "Archy"
