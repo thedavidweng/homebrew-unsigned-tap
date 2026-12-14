@@ -35,7 +35,8 @@ jobs:
     timeout-minutes: 10
     outputs:
       matrix: ${{ steps.generate-matrix.outputs.matrix }}
-    runs-on: macos-latest
+    # Matrix generation simulates target platforms; only native tests need macOS.
+    runs-on: ubuntu-latest
     steps:
       - uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
         with:
@@ -71,6 +72,23 @@ jobs:
           else
             brew generate-cask-ci-matrix --url "$PR_URL"
           fi
+      - name: Verify native maintenance test has a runner
+        env:
+          MATRIX: ${{ steps.generate-matrix.outputs.matrix }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          jobs = json.loads(os.environ["MATRIX"])
+          native = [
+              job for job in jobs
+              if not job.get("cask") and job.get("stable") is False
+              and job["runner"].startswith(("macos-", "xcode-"))
+          ]
+          if len(native) != 1:
+              raise SystemExit("Expected exactly one native tap syntax job for the macOS maintenance test")
+          PY
 
   test:
     if: ${{ github.event_name != 'pull_request' || !github.event.pull_request.draft }}
@@ -94,6 +112,11 @@ jobs:
           persist-credentials: false
       - name: Trust tap
         run: brew trust thedavidweng/unsigned-tap
+      - name: Test native macOS catch-up
+        if: ${{ !matrix.cask && matrix.stable == false && runner.os == 'macOS' }}
+        env:
+          PYTHONPATH: tests
+        run: python3 -m unittest -v test_autobump.CatchupGitIntegrationTests
       - name: Run brew test-bot --only-tap-syntax
         if: always() && !matrix.cask
         run: brew test-bot --tap '${{ matrix.tap }}' --only-tap-syntax

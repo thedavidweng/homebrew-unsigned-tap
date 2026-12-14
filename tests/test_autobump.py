@@ -418,6 +418,7 @@ class AutobumpWorkflowTests(unittest.TestCase):
         self.assertIn("1 cask(s) failed to bump: broken", result.stdout)
 
 
+@unittest.skipUnless(sys.platform == "darwin", "exercises the native Homebrew MacOS.version floor")
 class CatchupGitIntegrationTests(unittest.TestCase):
     def test_refreshes_existing_branch_in_isolated_git_remote(self):
         with tempfile.TemporaryDirectory() as tmp:
