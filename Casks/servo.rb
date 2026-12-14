@@ -1,9 +1,9 @@
 cask "servo" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2026-12-12"
-  sha256 arm:   "5c4cbdb9bee7e759d03b1e820ca8e5ee79262bcff27c7eeacddbf89cdc9d5e5d",
-         intel: "a4f7bb54d6fc46dc08f8d62eddd237c119e317d890d1c7190015fd7a6d994f62"
+  version "2026-12-13"
+  sha256 arm:   "fb555a4633636a6da78709565529355175b6e709febb35b7ca82fc024eee94f4",
+         intel: "3a80bc2e14c6a3d6483ead4459ff9b67427c1e87331441de0320d3b78e334f7a"
 
   url "https://github.com/servo/servo-nightly-builds/releases/download/#{version}/servo-#{arch}-apple-darwin.dmg"
   name "Servo"
