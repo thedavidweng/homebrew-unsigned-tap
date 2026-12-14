@@ -1,6 +1,6 @@
 cask "davmail-app" do
-  version "7.1.0,4498"
-  sha256 "4b1ed4467e1b3cf6a48f365d648dce08e2761f92f9ac3af5e5f1c976b919cb89"
+  version "7.2.0,4610"
+  sha256 "adbab33ac10fb57574774590f5baed5cc92d229d3a8a8f7df599c4714014c358"
 
   url "https://downloads.sourceforge.net/davmail/DavMail-MacOSX-#{version.csv.first}-#{version.csv.second}.app.zip"
   name "DavMail"
