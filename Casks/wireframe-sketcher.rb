@@ -1,9 +1,9 @@
 cask "wireframe-sketcher" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.4.4"
-  sha256 arm:   "c8e73d7bbc176b8ac89a83686e172c4bf35a7d016259ca2265efe112d0c631eb",
-         intel: "02f084adb708fcbd6ac02286e37c09d12e4ffedf13d536fa6a37cdf2ea14eac1"
+  version "7.5.0"
+  sha256 arm:   "bb3920235be11e9fa3796a43f3b085529eb24cb3a81f2e1672f356e479a590f2",
+         intel: "7fb6566a11ef71d11c49a2f43b5cf8c53e615d210c511987ebf4c6479e421ead"
 
   url "https://wireframesketcher.com/downloads/studio/dist/WireframeSketcher-#{version}-macosx.#{arch}.zip"
   name "WireframeSketcher"
