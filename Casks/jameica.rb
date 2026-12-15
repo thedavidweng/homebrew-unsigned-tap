@@ -1,9 +1,9 @@
 cask "jameica" do
   arch arm: "-aarch64", intel: "64"
 
-  version "2.12.0"
-  sha256 arm:   "0d01567ae868e3f4c73a03c809bf5f0379c37e1cd408563f5cab4b12c47feb20",
-         intel: "1d275e20a02876d3dbd6b042b4bfc2db1e98917854e50f3028c3189a14f8ec41"
+  version "2.14.0"
+  sha256 arm:   "95af35ef8db1bb1722abb150484e45b346a95ac6785ffbf6f084eb67fe47fded",
+         intel: "bc73d76484dd517404c110c69f5c11e49b77dbf6a00149e5899f5c5bb748760e"
 
   url "https://www.willuhn.de/products/jameica/releases/current/jameica/jameica-macos#{arch}-#{version}.zip"
   name "Jameica"
