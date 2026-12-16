@@ -1,9 +1,9 @@
 cask "salesforce-cli" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.161.16,2bb9238"
-  sha256 arm:   "0997eb2ed42d3f85726d06a8f872811edca35bce5dcdc4aadd2d2b3ecf9a1ded",
-         intel: "afb25de5e3992754efa352b605dc605c02717ecd3fb1f921d7ecab6b03622999"
+  version "2.162.7,fae5504"
+  sha256 arm:   "e943abff201fdf4fc82e5b8dd6f1d2fe635b48ad4d6dfcd1ad8e2607807dc4b3",
+         intel: "41016390cef1e28bb43b9045aa2dca212fb7e9d1d9cf6742f121d35f1868df14"
 
   url "https://github.com/salesforcecli/cli/releases/download/#{version.csv.first}/sf-v#{version.csv.first}-#{version.csv.second}-#{arch}.pkg"
   name "Salesforce CLI"
