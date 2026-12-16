@@ -1,9 +1,9 @@
 cask "electronmail" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.3.10"
-  sha256 arm:   "7863a938167fe82481685157c43d2d61d8563c24f047d9fefecb6c107eef4765",
-         intel: "f318f9db3c6d234ee9f8f66fb74fa7b975ea78eeb8048bbcfb7320dc2de4ea6c"
+  version "5.3.11"
+  sha256 arm:   "63f9665e8236ac8b9db38fc905489277f5eec02583ab178ec8582328d3530d9b",
+         intel: "125ecfe71ff3a7e3a9306f512817179c7008b5f8352eb2a4fa0b6dc26cec1c9b"
 
   url "https://github.com/vladimiry/ElectronMail/releases/download/v#{version}/electron-mail-#{version}-mac-#{arch}.dmg"
   name "ElectronMail"
