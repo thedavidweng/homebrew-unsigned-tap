@@ -1,6 +1,6 @@
 cask "7777" do
-  version "1.2.1"
-  sha256 "1aec08c7148f88b0ba3dac5451414f804d397de8f0c216e41d91d2034271eac9"
+  version "1.3.0"
+  sha256 "32b71d80af7805516f9ebef64699c27d7d908ee1843a89f6db7d297964087638"
 
   url "https://releases.port7777.com/#{version}/macos/7777"
   name "7777"
