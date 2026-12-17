@@ -1,9 +1,9 @@
 cask "chromedriver@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "160.0.8195.19"
-  sha256 arm:   "31e42fa78d61596507aebd514da530f17d7c00bcf3360fcb3715fd14d45193b1",
-         intel: "7b3ee24dabd6cdb281b8fd67c8e60e14826206e624a2f80868def1625b65cb7b"
+  version "161.0.8219.4"
+  sha256 arm:   "8eeaa59a4665b5bb325b97e57737908ae6533ad9cf512d40d8ecd7d8a64f268c",
+         intel: "768e74e33a9792c07443083a079c7fe3cb8ca0f3af630b16e32b8e825aacb82a"
 
   url "https://storage.googleapis.com/chrome-for-testing-public/#{version}/mac-#{arch}/chromedriver-mac-#{arch}.zip"
   name "ChromeDriver"
