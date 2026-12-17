@@ -1,9 +1,9 @@
 cask "nwjs" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.121.0"
-  sha256 arm:   "e6fd9cd5be9bbc8642edd65311db5969ac5c5ee3e2c748b9895729564b609a66",
-         intel: "f7a76fd083549489fc9aa7e70ad0412ba02970918c9338de337899ca47f30ee1"
+  version "0.122.0"
+  sha256 arm:   "1c117e1b6631ead9f63f9cfef9905b0e261d629449243ff0c0062dff04eeab4c",
+         intel: "1c0a6bbe1482e9aafcb3f854a6fd8476e844d5ffd67e6a407e814e4afdd7489b"
 
   url "https://dl.nwjs.io/v#{version}/nwjs-sdk-v#{version}-osx-#{arch}.zip"
   name "NW.js"
