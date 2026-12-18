@@ -1,6 +1,6 @@
 cask "schism-tracker" do
-  version "20261102"
-  sha256 "48e793b7efb351e4ef7e83b2462327ba5d6bb59813395a64be95c1f2a01f8480"
+  version "20261217"
+  sha256 "d1634e13c0bae07ce3402e7c7f9fa20641364492beccbc392d03967d3837f548"
 
   url "https://github.com/schismtracker/schismtracker/releases/download/#{version}/schismtracker-#{version}-macos.zip"
   name "Schism Tracker"
