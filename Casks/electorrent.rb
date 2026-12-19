@@ -1,6 +1,6 @@
 cask "electorrent" do
-  version "2.17.3"
-  sha256 "86c3ffcf433a53562e878a1eb14c402c0d30de6cc9820b4bfeccb3d9a782b360"
+  version "2.17.4"
+  sha256 "af32965842e576e904e3019bd63b33d1ba3bdb854781aabd11d50c5a1c4d6374"
 
   url "https://github.com/tympanix/Electorrent/releases/download/v#{version}/Electorrent-#{version}-universal.dmg"
   name "Electorrent"
