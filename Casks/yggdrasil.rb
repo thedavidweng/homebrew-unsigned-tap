@@ -1,9 +1,9 @@
 cask "yggdrasil" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.5.15"
-  sha256 arm:   "5c0a21337cedfe9d63625306aaed2d3db730edbc74ffa4c621e8e7c9699a921c",
-         intel: "4dc2baf5e8bd5c308ed636fbe065551ed4c5949673605831810e2af9957a7fe3"
+  version "0.5.16"
+  sha256 arm:   "e9bc2c0f2c779a5a068f62876ce621e0152b8880b829446ac3de71526793749b",
+         intel: "4ffbf88d3ae5f98652d1eefbbcd41b081f02bed341251cbb2948d60ef1e8ddb0"
 
   url "https://github.com/yggdrasil-network/yggdrasil-go/releases/download/v#{version}/yggdrasil-#{version}-macos-#{arch}.pkg"
   name "Yggdrasil"
