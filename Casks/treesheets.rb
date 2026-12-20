@@ -1,6 +1,6 @@
 cask "treesheets" do
-  version "2.25.1"
-  sha256 "0b5605af550acca17b299529679c5e237cc15899e292e8f57fd7cb1a57d3e8bd"
+  version "2.25.2"
+  sha256 "8535ead555e6c18431d821b7cd3f369b9e36282bd70525e3eb7cbd4ba6d5c54b"
 
   url "https://github.com/aardappel/treesheets/releases/download/v#{version}/TreeSheets-#{version}-macOS.dmg"
   name "TreeSheets"
