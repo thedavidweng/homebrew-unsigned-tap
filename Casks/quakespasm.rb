@@ -1,6 +1,6 @@
 cask "quakespasm" do
-  version "0.97.0"
-  sha256 "5115a98ed41f99cc21a1769df942d9cc03665c1d4c2f631785adfdd94a731c17"
+  version "0.97.1"
+  sha256 "ff16db6425d2b8210e8749f7cb2f1b40dc63ea14ed68635f8bb2f03f40811c23"
 
   url "https://downloads.sourceforge.net/quakespasm/Mac/QuakeSpasm-#{version}-osx-SDL2.zip"
   name "QuakeSpasm"
