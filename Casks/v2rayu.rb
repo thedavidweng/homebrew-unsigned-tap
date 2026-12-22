@@ -1,9 +1,9 @@
 cask "v2rayu" do
   arch arm: "arm64", intel: "64"
 
-  version "5.4.1"
-  sha256 arm:   "efe035f6f585140ca75c89debe07d5802d08e4495a0664a4b9eb0b1990f82001",
-         intel: "44134a088b01e2ecb5eec9dcbb26e70883dd30a6b5d7a98842d06493378759b2"
+  version "5.4.2"
+  sha256 arm:   "65dbc42e00cf4f40ac345cd35183e41dfe86b14db3c87b13a5a1c9c729f99399",
+         intel: "220dee5354ad46e1c024e9f300642f1dfae7d826b8bab0f3499b3bca75d15a12"
 
   url "https://github.com/yanue/V2rayU/releases/download/v#{version}/V2rayU-#{arch}.dmg"
   name "V2rayU"
