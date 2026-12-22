@@ -1,6 +1,6 @@
 cask "pixelorama" do
-  version "1.2.4"
-  sha256 "aef909572cb008174e758fbc36998823363e44d9eaffa974b156d4284c549ce7"
+  version "1.2.5"
+  sha256 "6273d571f03d9c05c0e8dc752ca8cd7cae24d2ab15ee6120d30e7670ca857b4c"
 
   url "https://github.com/Orama-Interactive/Pixelorama/releases/download/v#{version}/Pixelorama-Mac.dmg"
   name "Pixelorama"
