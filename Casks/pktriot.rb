@@ -1,9 +1,9 @@
 cask "pktriot" do
   arch arm: "arm64", intel: "intel"
 
-  version "1.2.2"
-  sha256 arm:   "2bea3ed5c2660f0bfe57da68ed39eb370aa2b616775fe46c4aadbe2adbb4dcbb",
-         intel: "7f5749b40a361b02dd7836d1691a07bfdeee053d296b670cb2f5deb4f2825a19"
+  version "1.3.0"
+  sha256 arm:   "a3e8c29a19f04ce1671dae8b63858664a31b8a50d2fb75bba0901720d5d68208",
+         intel: "119d44dbda3133ccfad4dafe5b70891f0ade5933bf6c229e079ee8ad7228a78c"
 
   url "https://download.packetriot.com/macos/pktriot-#{version}.macos.#{arch}.zip"
   name "pktriot"
