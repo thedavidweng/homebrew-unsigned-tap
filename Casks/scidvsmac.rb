@@ -1,6 +1,6 @@
 cask "scidvsmac" do
-  version "4.27"
-  sha256 "3a6ba7b47bdc35a83df9b534cb989c33c0d1d79180b1fbc91cbd7f9059f983a0"
+  version "5.0"
+  sha256 "b34c0a721b61d77e8cb56e1dd3aeaa5b11451a0b71d1a1fd74a6a51a3e948e3b"
 
   url "https://downloads.sourceforge.net/scidvspc/ScidvsMac-#{version}.x64.dmg"
   name "Scid vs. Mac"
