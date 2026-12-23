@@ -1,6 +1,6 @@
 cask "ubiquiti-unifi-controller" do
-  version "10.6.109"
-  sha256 "db4ff15d644daa72ac87f694c80392536953097bc6fb14e9e1198ef076f9e2f0"
+  version "10.6.111"
+  sha256 "c7b3927dca1569a6b84a81d613780600b333f87ba4633ec01d7fe96938abb750"
 
   url "https://dl.ubnt.com/unifi/#{version}/UniFi-Network-Server.dmg"
   name "Ubiquiti UniFi Network Controller"
