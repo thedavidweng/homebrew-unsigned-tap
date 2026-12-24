@@ -8,8 +8,8 @@ cask "vnote" do
     end
   end
   on_ventura :or_newer do
-    version "4.20.0"
-    sha256 "ead3af0081215fecb3fe04f2a63adf1e3f05231e2d3dc453c101978025247153"
+    version "4.21.0"
+    sha256 "671a93a75f3165b6a46a75911867072c9d7b1e0e3ddaae3d8dfeb0cccbf3271f"
   end
 
   url "https://github.com/vnotex/vnote/releases/download/v#{version}/VNote-#{version}-mac-universal.dmg"
