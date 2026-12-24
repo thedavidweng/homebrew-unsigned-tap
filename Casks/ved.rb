@@ -1,6 +1,6 @@
 cask "ved" do
-  version "1.12.2"
-  sha256 "c5d413a1cb6ba45900e3e79f3789d9a0eb78bf18b90ea8d2b138bde35c98a00b"
+  version "2.0"
+  sha256 "77f675707affe8e8d39392a43b4cab6eaccef5ad82bd21efb9be823daa04bf7e"
 
   url "https://tolp.nl/ved/files/download/mac/ved_#{version}_mac.dmg"
   name "ved"
