@@ -1,6 +1,6 @@
 cask "netxms-console" do
-  version "7.0.6"
-  sha256 "14056d7735ede90c799f0bc20ffb7646f2d73bad3dd9a4c95726d1a3b21b24a9"
+  version "7.1.0"
+  sha256 "c750e6d1155b9094894d1df56b8a4d0393cffa3185d880718d5d2e14af4ec1cc"
 
   url "https://netxms.com/download/releases/#{version.major_minor}/nxmc-#{version}.dmg"
   name "NetXMS Management Console"
