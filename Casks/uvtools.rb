@@ -1,9 +1,9 @@
 cask "uvtools" do
   arch arm: "arm64", intel: "x64"
 
-  version "7.2.3"
-  sha256 arm:   "45d6e4ad5e98bbb4f6daf4a86babf3b11b3dc9babead3ceb3f384dbd5e40432e",
-         intel: "f84969cb8cb5fb3ecf0e1ed18cbd777be3f3a9ce5fb2e3b47a11c94aada1b48d"
+  version "7.2.4"
+  sha256 arm:   "b4bd6425ed97f052a0eae7d8f043bdf69da8faf5efbd20189fd8726e5264f18e",
+         intel: "e6dcd854efca54193addf85e644e52e2b349ea71a97eb1114987c69902f882bd"
 
   url "https://github.com/sn4k3/UVtools/releases/download/v#{version}/UVtools_osx-#{arch}_v#{version}.zip"
   name "UVtools"
