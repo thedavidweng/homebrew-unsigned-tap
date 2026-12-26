@@ -1,9 +1,9 @@
 cask "librecad" do
   arch arm: "-arm64"
 
-  version "2.2.1.6"
-  sha256 arm:   "2c5049f5d38346b6152e5b000bb60060f3a2113484bba4bcb388cb690f275879",
-         intel: "b46eb69effae096b1fd1e85d0aa1b037a71661617ca733f607f4e9d681c9c770"
+  version "2.2.1.7"
+  sha256 arm:   "5521b327d0d57f50d7598060d2454186482aa190ae7704b81d14d3b0bd6a9592",
+         intel: "e4c83ffd20d86e77faa6f9cabe5f3c7ae37246b94e39cc1733f2c6060a636e9d"
 
   file_version = version.csv.second || version.csv.first
   url "https://github.com/LibreCAD/LibreCAD/releases/download/v#{version.csv.first}/LibreCAD-v#{file_version}#{arch}.dmg"
