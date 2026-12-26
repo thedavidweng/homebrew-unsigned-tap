@@ -1,6 +1,6 @@
 cask "olympus" do
-  version "6029"
-  sha256 "c54758da78e89ff288be23de194261d8e21f21d9421e739229051cf66a5dea63"
+  version "6128"
+  sha256 "4c3e701a776bcfaac559f76c1cdc8fd57fe48ec245bfdc435628d0b4febe88e9"
 
   url "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/#{version}/artifacts?artifactName=macos.main&$format=zip"
   name "Olympus"
