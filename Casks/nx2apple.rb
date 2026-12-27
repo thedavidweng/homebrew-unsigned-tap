@@ -1,6 +1,6 @@
 cask "nx2apple" do
-  version "1.5.6"
-  sha256 "b3fd51ab9eafa966e4898e737b2a1b63d6a3ef3415b9b43949c6a8874a5cb48a"
+  version "1.5.7"
+  sha256 "5a8d75261e1ed0107de35ed8e80658bc1fd6f23b07fca396976792345d0be02b"
 
   url "https://github.com/LNPANDY/NX2Apple/releases/download/v#{version}/NX2Apple-macOS-arm64.zip"
   name "NX2Apple"
