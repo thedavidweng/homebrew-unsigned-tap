@@ -1,6 +1,6 @@
 cask "c0re100-qbittorrent" do
-  version "5.3.1.10"
-  sha256 "edd2bef5f5e8a73b8c1bf9d2284d1bf363341cb3154a27de4d903a56ee6d0e72"
+  version "5.3.2.10"
+  sha256 "beab8f0ded19c84d5ba3c70db1f9d07832761d19d0325b6b991b152cd018aeb7"
 
   url "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-#{version}/qBittorrent-Enhanced-Edition-release-#{version}-macOS-universal.dmg"
   name "qBittorrent Enhanced Edition"
