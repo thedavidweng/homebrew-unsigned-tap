@@ -1,6 +1,6 @@
 cask "leocad" do
-  version "26.09"
-  sha256 "ff11940f01ed171165927dbe69c3e38fe04a8a7127c7176fd25e7e76303cae97"
+  version "26.12"
+  sha256 "d2d9fcd460d340328f3f7ee76f35b7b4d6e1e939fc91cebfd4d9b5b1cf3efaf3"
 
   url "https://github.com/leozide/leocad/releases/download/v#{version}/LeoCAD-macOS-#{version}.dmg"
   name "LeoCAD"
