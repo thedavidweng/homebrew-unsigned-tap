@@ -1,9 +1,9 @@
 cask "routeconverter" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.8"
-  sha256 arm:   "84ebc46d9053637f5cf8c731c9f6bc7e1680540ee754f64078e79e9c976278de",
-         intel: "2ed35272cd7e589c561a614a334aaef1d40c27dea03bd87bbbabc55a9c1c84bc"
+  version "3.9"
+  sha256 arm:   "6de0186a4b9239f98f7bbb7314d4bb49b559bffaf32acbf5d3a4d02b3f61018f",
+         intel: "859311b6bc3d9b3208a9380053f1d64dbc57d8a62440e31b2725e52ebdce4029"
 
   url "https://releases.routeconverter.com/previous-releases/#{version}/RouteConverterMac-#{arch}.app.zip"
   name "RouteConverter"
