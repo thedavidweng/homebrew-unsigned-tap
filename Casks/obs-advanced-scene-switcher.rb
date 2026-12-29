@@ -1,6 +1,6 @@
 cask "obs-advanced-scene-switcher" do
-  version "1.37.2"
-  sha256 "73e9b636b96ee21891fc7d25e2cec43a651e26bc61958b255c81fb1c1169ad10"
+  version "1.38.0"
+  sha256 "06d1ac06eff014f49adba4abaa04c4d2e01e9e14111bf87d7dcdf26e4d975d83"
 
   url "https://github.com/WarmUpTill/SceneSwitcher/releases/download/#{version}/advanced-scene-switcher-#{version}-macos-universal.pkg"
   name "OBS Advanced Scene Switcher"
