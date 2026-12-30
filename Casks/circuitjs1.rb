@@ -2,9 +2,9 @@ cask "circuitjs1" do
   # NOTE: "1" is not a version number, but an intrinsic part of the product name
   arch arm: "arm", intel: "x86"
 
-  version "5.0.6ts"
-  sha256 arm:   "56300943ca2be88fc0d22e8c391be3cf40ed969475bbd723491f251f78f61c55",
-         intel: "4d360144a7198e5bda34dcc916bb555e4f407633541839cda36b2887af227b91"
+  version "5.1.0ts"
+  sha256 arm:   "bb2692804ec01dd00e1aeec39bc5ec221cb9a401fe6bd8bfc573c7d62035a559",
+         intel: "2ffbafcd9436392c6e6eae2b1f22545728791ec5339883fda76b3a758e02d38b"
 
   url "https://www.falstad.com/circuit/offline/CircuitJS1-#{version}-mac#{arch}.dmg"
   name "Falstad CircuitJS"
