@@ -1,6 +1,6 @@
 cask "mumble@snapshot" do
-  version "1.6.1001"
-  sha256 "9572259ec3a9078d5938693c17cce11b80a8b3c5c1e424115a620a978958593f"
+  version "1.6.1069"
+  sha256 "bd42066bd2ea0a59306d9ef6d8f39b881568348f3310b0e5b6fe276b152abb5d"
 
   url "https://dl.mumble.info/snapshot/mumble_client-#{version}.x64.dmg"
   name "Mumble Snapshot"
