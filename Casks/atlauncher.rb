@@ -1,6 +1,6 @@
 cask "atlauncher" do
-  version "3.4.43.1"
-  sha256 "ca8d6e5b5ebf7a7c3024aad824bf7c3dcbd2c4e9c0dbb970374cc9f1b917fe9c"
+  version "3.4.44.0"
+  sha256 "a3b2957abaceb7d63e23e62637afb04a5be9a41de2c85d43ae200c6977471dd1"
 
   url "https://github.com/ATLauncher/ATLauncher/releases/download/v#{version}/ATLauncher-#{version}.zip"
   name "ATLauncher"
