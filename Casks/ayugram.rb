@@ -1,13 +1,13 @@
 cask "ayugram" do
-  version "7.2.9"
-  sha256 "b634e44b647d189f656d54e970e95d8afdc8371dd4b4124933732d3b91907a5b"
+  version "7.6.0"
+  sha256 "e391bef031695c5c015a5a35016e93835a30e5220900b3f15c2cf788879b67ea"
 
   url "https://github.com/AyuGram/AyuGramDesktop/releases/download/v#{version}/AyuGram.dmg"
   name "AyuGram"
   desc "Telegram client with ghost mode and message history"
   homepage "https://github.com/AyuGram/AyuGramDesktop"
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "AyuGram.app"
 
