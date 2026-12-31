@@ -104,8 +104,8 @@ jobs:
     steps:
       - uses: Homebrew/actions/setup-homebrew@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
         with:
-          core: true
-          cask: true
+          core: false
+          cask: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
@@ -130,7 +130,7 @@ jobs:
   conclusion:
     timeout-minutes: 10
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     if: ${{ (github.event_name != 'pull_request' || !github.event.pull_request.draft) && (always()) }}
     steps:
       - run: ${{ needs.test.result == 'success' }}
