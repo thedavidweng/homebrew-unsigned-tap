@@ -1,4 +1,5 @@
 import json
+import re
 import subprocess
 import unittest
 from pathlib import Path
@@ -23,11 +24,18 @@ class MfilesPlatformTests(unittest.TestCase):
         '''
         path = Path(__file__).resolve().parents[1] / "Casks/mfiles.rb"
         result = subprocess.check_output(["brew", "ruby", "-e", script, str(path)], text=True)
+        # Automated bumps update the current version; the legacy version stays fixed.
+        current = re.search(
+            r'on_monterey :or_newer do\s+version "([^"]+)"',
+            path.read_text(),
+        )
+        self.assertIsNotNone(current)
+        self.assertNotEqual(current.group(1), "2.5.3,20240328")
         self.assertEqual(json.loads(result), [
             ["big_sur", "arm", "2.5.3,20240328", True],
             ["big_sur", "intel", "2.5.3,20240328", True],
-            ["monterey", "arm", "2.6.1,2026110601", False],
-            ["monterey", "intel", "2.6.1,2026110601", False],
-            ["sequoia", "arm", "2.6.1,2026110601", False],
-            ["sequoia", "intel", "2.6.1,2026110601", False],
+            ["monterey", "arm", current.group(1), False],
+            ["monterey", "intel", current.group(1), False],
+            ["sequoia", "arm", current.group(1), False],
+            ["sequoia", "intel", current.group(1), False],
         ])
