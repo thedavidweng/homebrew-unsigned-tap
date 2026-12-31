@@ -8,8 +8,8 @@ cask "mfiles" do
     end
   end
   on_monterey :or_newer do
-    version "2.6.1,2026110601"
-    sha256 "5d1b101638c3a8a7fd27e64b7b05f2785fc1af64de5cd2fc8fbacf0b33d6b11d"
+    version "3.0.0,2027010101"
+    sha256 "24d9e4f9c7a6bf7a7b291bf599b716f6bedb3299b68a330d0ff20eeb46c1b74b"
 
     livecheck do
       url :homepage
