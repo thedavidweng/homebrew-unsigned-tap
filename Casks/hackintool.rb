@@ -1,5 +1,5 @@
 cask "hackintool" do
-  version "5.0.23"
+  version "5.0.24"
   sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/headkaze/Hackintool/releases/download/#{version}/Hackintool.zip"
