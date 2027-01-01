@@ -1,9 +1,9 @@
 cask "dosbox-x-app" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2026.12.01"
-  sha256 arm:   "e385123cfcba32b843a24c54012a961d6a1b98e9d42144c204f51bc956b9977b",
-         intel: "77f83fb139675022ea5956c59aeacd2d7ba12c13030172436a74657afa7c5036"
+  version "2027.01.01"
+  sha256 arm:   "8bf350c3eb4f5b080b63bea61f12161c79863c2d841dbcbc99d0359229815089",
+         intel: "fdf8267e7ab0139ad1cada705bc3c8d18bf8882bc92ced3ede05c46e9e288653"
 
   file_version = version.csv.second || version.csv.first
   url "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v#{version.csv.first}/dosbox-x-macosx-#{arch}-#{file_version}.zip"
