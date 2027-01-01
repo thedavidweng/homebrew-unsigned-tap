@@ -1,6 +1,6 @@
 cask "textadept" do
-  version "13.1"
-  sha256 "15bcfa211f8692e1048340503a2b13cbab3891f88b72f17f6774cd89cd97c0da"
+  version "13.2"
+  sha256 "3e064ce522ce4156e7b8b9edef7cf9da127c1550c02c9573709101470db5dbd4"
 
   url "https://github.com/orbitalquark/textadept/releases/download/textadept_#{version}/textadept_#{version}.macOS.zip"
   name "Textadept"
