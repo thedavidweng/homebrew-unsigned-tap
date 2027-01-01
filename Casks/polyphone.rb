@@ -1,9 +1,9 @@
 cask "polyphone" do
   arch arm: "12", intel: "12_Intel"
 
-  version "2.7.4"
-  sha256 arm:   "bc5c3e9bc409f97ab95f5ebea3dc266e89137d94f59ef804bc8f6fdbe35bcd2b",
-         intel: "1ea16a463a17392150a3711188a1ef256eab54e7e9a1e88ac21ade4e6d778622"
+  version "2.8.0"
+  sha256 arm:   "79e4b103057a8cafad27a5442fb6b78a2ae2944e03a453c2167b2af80890662b",
+         intel: "ec160d4be32420de797cf6f77b3562ba43f86db8a5c76149fdd5493d7a09100c"
 
   url "https://github.com/davy7125/polyphone/releases/download/#{version}/Polyphone_#{version}-macOS_#{arch}.dmg"
   name "Polyphone"
