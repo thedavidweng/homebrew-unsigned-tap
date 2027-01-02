@@ -1,6 +1,6 @@
 cask "cakebrewjs" do
-  version "2.102"
-  sha256 "151be33f8d86b700d66324d595346eeefaf042d1ca69f34c775bceac4bfbf569"
+  version "2.103"
+  sha256 "325b237306adef57acee2008af480f4734d61ce56190a583eb8864e35b24b8d2"
 
   url "https://downloads.sourceforge.net/cakebrewjs/Cakebrewjs-#{version}-Darwin.dmg"
   name "Cakebrewjs"
@@ -12,9 +12,9 @@ cask "cakebrewjs" do
     regex(%r{url=.*?/cakebrewjs[._-]v?(\d+(?:\.\d+)+)(?:[._-]Darwin)?\.dmg}i)
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
-  app "cakebrewjs.app"
+  app "Cakebrewjs.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
