@@ -1,6 +1,6 @@
 cask "whichspace" do
-  version "1.8.3"
-  sha256 "d559ab90e0b08550bc4407e8be63bd342f3e441284d7f13573a9fe96fec042b2"
+  version "1.8.5"
+  sha256 "bad053770df5318b53b6c468da7370d980550ad2ee1bf277eaa20054f61c4225"
 
   url "https://github.com/gechr/WhichSpace/releases/download/v#{version}/WhichSpace.zip"
   name "WhichSpace"
