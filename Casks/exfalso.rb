@@ -1,6 +1,6 @@
 cask "exfalso" do
-  version "4.4.0"
-  sha256 "0e0fca957833ab1b6ea58b7617984d4fb3633b30ab5e8ad58128b11cd32ca5d9"
+  version "4.8.0"
+  sha256 "552ed04a3a839f5c66cbc9c6394d41f10d7d77963ab8a0a3cd8b2136d2af7bcc"
 
   url "https://github.com/quodlibet/quodlibet/releases/download/release-#{version}/ExFalso-#{version}.dmg"
   name "Ex Falso"
