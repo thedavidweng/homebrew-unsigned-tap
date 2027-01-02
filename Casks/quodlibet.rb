@@ -1,6 +1,6 @@
 cask "quodlibet" do
-  version "4.4.0"
-  sha256 "e06e1026e57699b6533fa0787da404c3dfdd3056eefcfcfce7a4a5be7f67b081"
+  version "4.8.0"
+  sha256 "9b0e158ceec243a6bb407f2ef1b5b6ccc75409eb469d1a334ea625bc3a892c18"
 
   url "https://github.com/quodlibet/quodlibet/releases/download/release-#{version}/QuodLibet-#{version}.dmg"
   name "Quod Libet"
